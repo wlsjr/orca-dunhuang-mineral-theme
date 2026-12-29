@@ -1,6 +1,6 @@
 # 敦煌岩彩 · Orca 主题
 
-以敦煌矿物颜料与岩层纹理为灵感的暖色深色主题。当前版本 **1.0.2**，本机实测 Orca **1.4.324**；清单要求 Orca >= 1.4.246。
+以敦煌矿物颜料与岩层纹理为灵感的暖色深色主题。当前版本 **1.0.3**，本机实测 Orca **1.4.324**；清单要求 Orca >= 1.4.246。
 
 ## 功能
 
@@ -30,10 +30,26 @@ orca plugin validate . --json
 python build.py
 ```
 
-生成 `dist/dunhuang-mineral-theme-1.0.2.zip`，解压到新文件夹后按上述步骤安装。压缩包只包含清单、面板、README 和主题资源。
+生成 `dist/dunhuang-mineral-theme-1.0.3.zip`，解压到新文件夹后按上述步骤安装。压缩包只包含清单、面板、README 和主题资源。
 
 ## 内置画作预览
 
 ![岩彩图鉴插画](assets/atlas.png)
 
 此图为插件内置画作资源，实际显示范围随 Orca 面板宽度调整。
+
+## 许可
+
+整个插件采用 [MIT License](LICENSE)，授权范围包括全部代码、主题配置、文件图标、文档，以及 assets/ 下的壁纸和插画（含 atlas.png、strata.png、strata.webp）。允许使用、复制、修改、分发及商业使用，须保留版权声明和许可文本。
+
+## 社区市场
+
+[市场详情与索引状态](https://www.onorca.dev/plugins/wlsjr/orca-dunhuang-mineral-theme)。发布标签为 v1.0.3；标签提交固定后不会移动。市场自动索引前，可在 Orca 从 Git URL 安装 https://github.com/wlsjr/orca-dunhuang-mineral-theme/releases/tag/v1.0.3，或运行：
+
+```powershell
+orca plugin install wlsjr/orca-dunhuang-mineral-theme@v1.0.3 --json
+```
+
+安装身份为 wlsjr.dunhuang-mineral-theme。按当前官方清单参考，publisher 已弃用，由仓库所有者 wlsjr 推导，因此不在清单中填写；engines.orca 保持 >=1.4.246，满足省略 publisher 和 HTML 面板 ui 字段的最低版本要求。repository 指向公开源仓库。
+
+压缩包同时包含 LICENSE；dist、.orca、node_modules 和缓存不提交到发布标签，市场从标签提交读取资源。

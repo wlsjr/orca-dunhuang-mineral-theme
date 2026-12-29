@@ -3,7 +3,9 @@
   "execution": "sandboxed-ui",
   "id": "dunhuang-mineral-theme",
   "name": "敦煌岩彩",
-  "version": "1.0.2",
+  "version": "1.0.3",
+  "repository": "https://github.com/wlsjr/orca-dunhuang-mineral-theme",
+  "license": "MIT",
   "description": "暖岩褐主题、矿物层理壁纸与岩彩图鉴。全部资源离线内置。",
   "engines": {
     "orca": ">=1.4.246"
