@@ -3,7 +3,7 @@
   "execution": "sandboxed-ui",
   "id": "dunhuang-mineral-theme",
   "name": "敦煌岩彩",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "repository": "https://github.com/wlsjr/orca-dunhuang-mineral-theme",
   "license": "MIT",
   "description": "暖岩褐主题、矿物层理壁纸与岩彩图鉴。全部资源离线内置。",
@@ -54,5 +54,6 @@
       "caption": "真实应用效果裁图：终端背景不透明度 60%，右侧为岩彩图鉴；已裁去私人侧栏和路径，并缩放至 1600×1000。",
       "theme": "dark"
     }
-  ]
+  ],
+  "icon": "assets/icon.webp"
 }
