@@ -1,0 +1,44 @@
+{
+  "manifestVersion": 2,
+  "execution": "sandboxed-ui",
+  "id": "dunhuang-mineral-theme",
+  "name": "敦煌岩彩",
+  "version": "1.0.2",
+  "description": "暖岩褐主题、矿物层理壁纸与岩彩图鉴。全部资源离线内置。",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "capabilities": [],
+  "contributes": {
+    "themes": [
+      {
+        "id": "mineral",
+        "title": "敦煌岩彩 · 暖岩褐",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "mineral",
+        "title": "敦煌岩彩 · ANSI",
+        "path": "terminal/dark.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "mineral",
+        "title": "敦煌岩彩 · 文件图标",
+        "path": "icons/theme.json"
+      }
+    ],
+    "panels": [
+      {
+        "id": "atlas",
+        "title": "岩彩图鉴",
+        "icon": "layers",
+        "entry": "panel.html",
+        "ui": "html"
+      }
+    ]
+  }
+}

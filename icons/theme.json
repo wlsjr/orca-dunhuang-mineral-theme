@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "icons": {
+    "file": "icons/file.svg",
+    "folder": "icons/folder.svg",
+    "folder-open": "icons/folder.svg"
+  },
+  "fileNames": {
+    "readme.md": "icons/markdown.svg"
+  },
+  "fileExtensions": {
+    "md": "icons/markdown.svg",
+    "ts": "icons/typescript.svg",
+    "tsx": "icons/typescript.svg",
+    "js": "icons/typescript.svg",
+    "jsx": "icons/typescript.svg",
+    "json": "icons/json.svg"
+  }
+}
