@@ -1,6 +1,6 @@
 # 敦煌岩彩 · Orca 主题
 
-以敦煌矿物颜料与岩层纹理为灵感的暖色深色主题。当前版本 **1.0.6**，本机实测 Orca **1.4.324**；清单要求 Orca >= 1.4.246。
+以敦煌矿物颜料与岩层纹理为灵感的暖色深色主题。当前版本 **1.0.7**，本机实测 Orca **1.4.324**；清单要求 Orca >= 1.4.246。
 
 ## 功能
 
@@ -30,7 +30,7 @@ orca plugin validate . --json
 python build.py
 ```
 
-生成 `dist/dunhuang-mineral-theme-1.0.6.zip`，解压到新文件夹后按上述步骤安装。压缩包只包含清单、面板、README、LICENSE 和主题资源。
+生成 `dist/dunhuang-mineral-theme-1.0.7.zip`，解压到新文件夹后按上述步骤安装。压缩包只包含清单、面板、README、LICENSE 和主题资源。
 
 ## 内置画作预览
 
@@ -44,10 +44,10 @@ python build.py
 
 ## 社区市场
 
-[市场详情与索引状态](https://www.onorca.dev/plugins/wlsjr/orca-dunhuang-mineral-theme)。发布标签为 v1.0.6；标签提交固定后不会移动。市场自动索引前，可在 Orca 从 Git URL 安装 https://github.com/wlsjr/orca-dunhuang-mineral-theme/releases/tag/v1.0.6，或运行：
+[市场详情与索引状态](https://www.onorca.dev/plugins/wlsjr/orca-dunhuang-mineral-theme)。发布标签为 v1.0.7；标签提交固定后不会移动。市场自动索引前，可在 Orca 从 Git URL 安装 https://github.com/wlsjr/orca-dunhuang-mineral-theme/releases/tag/v1.0.7，或运行：
 
 ```powershell
-orca plugin install wlsjr/orca-dunhuang-mineral-theme@v1.0.6 --json
+orca plugin install wlsjr/orca-dunhuang-mineral-theme@v1.0.7 --json
 ```
 
 安装身份为 wlsjr.dunhuang-mineral-theme。按当前官方清单参考，publisher 已弃用，由仓库所有者 wlsjr 推导，因此不在清单中填写；engines.orca 保持 >=1.4.246，满足省略 publisher 和 HTML 面板 ui 字段的最低版本要求。repository 指向公开源仓库。
@@ -62,9 +62,13 @@ orca plugin install wlsjr/orca-dunhuang-mineral-theme@v1.0.6 --json
 
 ## 市场效果预览
 
-![终端岩层壁纸与岩彩图鉴实机效果](assets/preview.webp)
+![真实操作区：清单、终端输出与主题文件树](assets/preview.webp)
 
-市场封面和图库共同使用这张 1600×1000 WebP 实机效果图，避免重复资源。图像来自既有 Orca 实机截图，裁去私人侧栏、聊天、标签和终端路径，保留终端背景与右侧图鉴的真实效果，再等比例缩放；未合成应用界面。此预览图片同样采用 MIT License。
+![真实终端命令、输出与岩彩图鉴](assets/terminal-preview.webp)
+
+两张预览均为 Orca 1.4.324 中真实启用岩彩主题后的工作区实拍，展示公开仓库清单、实际执行的 PowerShell 命令和真实输出。主图带文件树，第二张带岩彩图鉴；终端背景不透明度保持实机设置。截图时使用简短的 PS demo> 提示符，隐藏私人侧栏，裁去标签栏与状态栏，没有绘制界面或叠加代码文字。画面记录拍摄时公开版本 1.0.6 的内容，主题、壁纸和图鉴渲染资源与本版一致。
+
+截图采集为原生 1616×860 JPEG，再无缩放裁为 1560×800；提供 PNG 审阅图，市场包使用同尺寸 WebP 以控制下载大小。全部预览同样采用 MIT License。
 
 ## 搜索图标
 

@@ -3,7 +3,7 @@
   "execution": "sandboxed-ui",
   "id": "dunhuang-mineral-theme",
   "name": "敦煌岩彩",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "repository": "https://github.com/wlsjr/orca-dunhuang-mineral-theme",
   "license": "MIT",
   "description": "暖岩褐主题、矿物层理壁纸与岩彩图鉴。全部资源离线内置。",
@@ -45,13 +45,19 @@
   },
   "cover": {
     "path": "assets/preview.webp",
-    "alt": "敦煌岩彩实机效果：左侧终端显示暖褐色岩层壁纸，右侧岩彩图鉴显示石窟山崖、金色飘带与四种矿物色样"
+    "alt": "真实 Orca 工作区：终端显示公开主题清单和资源查询输出，文字后可见岩层壁纸，右侧为主题仓库文件树"
   },
   "screenshots": [
     {
       "path": "assets/preview.webp",
-      "alt": "Orca 实际运行的敦煌岩彩主题，终端岩层背景与右侧岩彩图鉴并排显示",
-      "caption": "真实应用效果裁图：终端背景不透明度 60%，右侧为岩彩图鉴；已裁去私人侧栏和路径，并缩放至 1600×1000。",
+      "alt": "岩彩主题真实工作区，终端运行 Get-Content 与 Get-ChildItem 并显示清单和资源大小，右侧为文件树",
+      "caption": "真实操作区：公开主题仓库清单、终端查询输出和文件树。",
+      "theme": "dark"
+    },
+    {
+      "path": "assets/terminal-preview.webp",
+      "alt": "岩彩终端实际命令与输出，岩层壁纸透过操作区显示，右侧并排展示岩彩图鉴和四种矿物色样",
+      "caption": "真实终端与岩彩图鉴：命令、输出及完整界面边界均来自实机采集。",
       "theme": "dark"
     }
   ],
